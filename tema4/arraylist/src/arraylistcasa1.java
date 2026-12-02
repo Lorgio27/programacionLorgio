@@ -1,26 +1,40 @@
 import java.util.ArrayList;
+import java.util.Scanner;
 
 public class arraylistcasa1 {
-    static void main() {
-ArrayList<Integer>arraylist = new ArrayList<Integer>(); // INTEGER sirve para identificar el tipo de dato que se mete y lo de now... siempre va
- arraylist.add (1);// SIRVE PARA ANADIR NUMEROS
- arraylist.add (2);
- arraylist.add (3);
+    void main() {
+       ArrayList<String> productos = new ArrayList<String>();
+       int opcion;
+        Scanner lector = new Scanner(System.in);
 
-arraylist.set(1,23); //SIRVE PARA CAMBIAR UN DATO EN LA POSICION DEL PRIMER NUMEROO (1 EN ESRE CASO)(,OBLIGATORIAMENTE SIEMPRE) Y EL NUMERO POR EL QUE QUIERAS CAMBIAR ALGO
+       do {mostrarMenu();
+       opcion = lector.nextInt();
+        elegiropcion(opcion, productos,lector);
 
-arraylist.addFirst (4); //PARA PONERLO EL PRIMERO
-arraylist.addLast (7); //PARA PONERLO EL SEGUNDO
-
-arraylist.remove(1);//PARA BORRAR UN INDICE O EL DATO DE ESA POSICION
-
-arraylist.contains(23); //PARA
-
-System.out.println("ELEMENTOS "+arraylist);
-System.out.println("ELEMENTO en posicion 1 "+arraylist.get(1));
-System.out.println("Lista vaica?"+arraylist.isEmpty()); //POR SI ESTA VACIO
-
+       }while(opcion !=5 );
+    }
+    public void mostrarMenu(){
+        System.out.println(" 1.Anadir productos\n 2.Mostrar productos \n 3.Eliminar producto \n 4.Eliminar todos los productos \n 5.Salir");
 
     }
 
+    public void elegiropcion(int opcion,  ArrayList<String> productos, Scanner lector){
+
+            switch(opcion){
+                case 1->{}
+                case 2->{}
+                case 3->{}
+                case 4->{}
+                case 5->{
+                    System.out.println("Saliendo");}
+                default -> System.out.println("Opcion no valida");}
+    }
+
+    public void anadirproducto(ArrayList<String> productos, Scanner lector){
+
+    }
+    public void MOstrarlista() {
+        ArrayList<String> productos = new ArrayList<String>();
+
+    }
 }
