@@ -5,6 +5,6 @@ public class Profesor {
 
     }
 
-    public void ponerNotas(Alumno alumno)
+    public void ponerNotas(Alumno alumno){}
 
 }
